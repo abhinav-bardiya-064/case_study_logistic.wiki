@@ -19,7 +19,7 @@ Our Primary aim is to reduce operational cost and optimize & earn more profits.
 (Example: Classic example of liner regression)
 <img src='https://github.com/abhinav-bardiya-064/case_study_logistic/blob/master/images/case_study_3.bmp'></img>
 
-## Case Study 4 : Getting an assignment of delivering some good to Kashmir, how many drivers are qualified or non-qualified for delivery.
+## Case Study 4 : Getting an assignment of delivering some goods to Kashmir, how many drivers are qualified or non-qualified for delivery.
 (Example of Logistic regression)
 <img src='https://github.com/abhinav-bardiya-064/case_study_logistic/blob/master/images/case_study_4.bmp'></img>
  
