@@ -20,5 +20,5 @@ Our Primary aim is to reduce operational cost and optimize & earn more profits.
 (Example: Mac Donald's Pizza delivery system)
 
 ## Case Study 6 : A fleet of Vehicle A has booked for date 20, that 3000 metric tones of x-mineral be imported to India, we know by predictive analysis by that time company B also give order to us on nearly 25th of same month. Than We will send lucrative offer to company A and B both.
-(Example: Buy prouct B along with in next 1 hour and get 10% additional discount- SKY Shoppe)
+(Example: Send offer to company A that a new logistic fleet with more experienced staff will handle your request by 22th of same month, telling same story to company B that please book a order soon a new fleet with excellent staff is about to set sail for India on 22th of same month.)
 
