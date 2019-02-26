@@ -21,6 +21,7 @@ Our Primary aim is to reduce operational cost and optimize & earn more profits.
 
 ## Case Study 4 : Getting an assignment of delivering some good to Kashmir, how many drivers are qualified or non-qualified for delivery.
 (Example of Logistic regression)
+<img src='https://github.com/abhinav-bardiya-064/case_study_logistic/blob/master/images/case_study_4.bmp'></img>
  
 ## Case Study 5 : How to keep logistic drivers engaged on assignments. suppose city A receives 100 order and city B receives less assignment 50 more drivers are near to city B then recommending nearest available port location as city B.
 (Example: Mac Donald's Pizza delivery system)
