@@ -7,7 +7,7 @@ Our Primary aim is to reduce operational cost and optimize & earn more profits.
 
 ## Case Study 1 : How can we detect anomalous behivour of logistic drivers or detecting which logistic vehicle is under performing. 
 
-## Case Study 2 : Recommending best route to drivers based on experience... city A city B.
+## Case Study 2 : Recommending best route to drivers based on experience... sending goods from city A to city B.
 (Example: Like movie recommendations on Netflix)
 
 ## Case Study 3 : Analyzing the trend and performance of various logistics, that when we started working for different industry, how many potential customer we had and what is the profit.
