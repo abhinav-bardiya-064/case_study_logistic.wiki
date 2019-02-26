@@ -5,7 +5,7 @@ Last edited: 26-Feb-2019
 
 Our Primary aim is to reduce operational cost and optimize & earn more profits.
 
-## Case Study 1 : How can we detect anomalous behivour of logistic drivers or detecting which logistic vehicle is under performing. 
+## Case Study 1 : How can we detect anomalous behaviour of logistic drivers or detecting which logistic vehicle is under performing. 
 
 <img src='https://github.com/abhinav-bardiya-064/case_study_logistic/blob/master/images/case_study_1.bmp'></img>
 
