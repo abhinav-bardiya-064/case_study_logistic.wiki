@@ -25,6 +25,7 @@ Our Primary aim is to reduce operational cost and optimize & earn more profits.
  
 ## Case Study 5 : How to keep logistic drivers engaged on assignments. suppose city A receives 100 order and city B receives less assignment nearly 50 only and more drivers near to city B are idle then recommending nearest available port location as city B and choosing nearest available driver to B location.
 (Example: Mac Donald's Pizza delivery system and use of K-means clustering)
+<img src='https://github.com/abhinav-bardiya-064/case_study_logistic/blob/master/images/case_study_5.bmp'></img>
 
 ## Case Study 6 : A fleet of Vehicle A has booked for date 20, that 3000 metric tones of x-mineral be imported to India, we know by predictive analysis by that time company B also give order to us on nearly 25th of same month. Then We will send lucrative offer to company A and B both.
 (Example: Send offer to company A that a new logistic fleet with more experienced staff will handle your request by 22th of same month, telling same story to company B that please book a order soon a new fleet with excellent staff is about to set sail for India on 22th of same month.)
