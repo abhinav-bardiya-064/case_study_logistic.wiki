@@ -12,6 +12,9 @@ Our Primary aim is to reduce operational cost and optimize & earn more profits.
 ## Case Study 2 : Recommending best route to drivers based on experience... sending goods from city A to city B.
 (Example: Like movie recommendations on Netflix)
 
+
+<img src='https://github.com/abhinav-bardiya-064/case_study_logistic/blob/master/images/case_study_2.bmp'></img>
+
 ## Case Study 3 : Analyzing the trend and performance of various logistics, that when we started working for different industry, how many potential customer we had and what is the profit.
 (Example: Classic example of liner regression)
 
